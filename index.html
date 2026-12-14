@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live Interativa TTK — Jogos interativos para live no TikTok</title>
+<meta name="description" content="Jogos interativos para live no TikTok: Quiz, Bingo, Arena, Desenha sua foto e Boquenilce Mundo 3D. O chat joga pelos comentários. 30 minutos grátis todo dia.">
+<meta name="keywords" content="jogos para live, jogos interativos TikTok, live interativa, quiz para live, bingo para live, Boquenilce, Mundo 3D, desenha sua foto">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://live-interativa-ttk.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Live Interativa TTK">
+<meta property="og:title" content="Live Interativa TTK — Jogos interativos para live no TikTok">
+<meta property="og:description" content="Quiz, Bingo, Arena, Desenha sua foto e Boquenilce Mundo 3D: o chat da sua live joga pelos comentários. 30 minutos grátis todo dia.">
+<meta property="og:url" content="https://live-interativa-ttk.onrender.com/">
+<meta property="og:image" content="https://live-interativa-ttk.onrender.com/logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Live Interativa TTK — jogos interativos para live">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live Interativa TTK — Jogos interativos para live no TikTok">
+<meta name="twitter:description" content="O chat da sua live joga pelos comentários: Quiz, Bingo, Arena, Desenha sua foto e Boquenilce Mundo 3D.">
+<meta name="twitter:image" content="https://live-interativa-ttk.onrender.com/logo.png">
+<meta name="twitter:image:alt" content="Live Interativa TTK — jogos interativos para live">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://live-interativa-ttk.onrender.com/#website","url":"https://live-interativa-ttk.onrender.com/","name":"Live Interativa TTK","alternateName":"LIVE INTERATIVA TTK","inLanguage":"pt-BR","description":"Jogos interativos para live no TikTok em que o chat joga pelos comentários."},
+{"@type":"WebApplication","@id":"https://live-interativa-ttk.onrender.com/#app","url":"https://live-interativa-ttk.onrender.com/","name":"Live Interativa TTK","applicationCategory":"GameApplication","operatingSystem":"Web","browserRequirements":"Requer um navegador moderno com JavaScript","inLanguage":"pt-BR","image":"https://live-interativa-ttk.onrender.com/logo.png","description":"Jogos interativos para live no TikTok: Quiz, Bingo, Arena da Treta, Desenha sua foto e Boquenilce Mundo 3D, com o chat jogando pelos comentários.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","description":"30 minutos grátis todo dia"}},
+{"@type":"ItemList","name":"Jogos da Live Interativa TTK","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Boquenilce — Mundo 3D","url":"https://live-interativa-ttk.onrender.com/mundo3d"},
+{"@type":"ListItem","position":2,"name":"Quiz dos Pontos","url":"https://live-interativa-ttk.onrender.com/jogo"},
+{"@type":"ListItem","position":3,"name":"Bingo da Live","url":"https://live-interativa-ttk.onrender.com/bingo"},
+{"@type":"ListItem","position":4,"name":"Desenha sua foto","url":"https://live-interativa-ttk.onrender.com/desenha-foto"},
+{"@type":"ListItem","position":5,"name":"Arena da Treta","url":"https://live-interativa-ttk.onrender.com/arena"},
+{"@type":"ListItem","position":6,"name":"Adivinha o Desenho","url":"https://live-interativa-ttk.onrender.com/desenho"},
+{"@type":"ListItem","position":7,"name":"Duelo de Pipas","url":"https://live-interativa-ttk.onrender.com/pipas"},
+{"@type":"ListItem","position":8,"name":"Caça-Palavras do Chat","url":"https://live-interativa-ttk.onrender.com/caca"},
+{"@type":"ListItem","position":9,"name":"Forca do Chat","url":"https://live-interativa-ttk.onrender.com/forca"},
+{"@type":"ListItem","position":10,"name":"Stop do Chat","url":"https://live-interativa-ttk.onrender.com/stop"},
+{"@type":"ListItem","position":11,"name":"Corrida do Chat","url":"https://live-interativa-ttk.onrender.com/corrida"}
+]}
+]}
+</script>
+<link rel="icon" href="/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0a0018">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--bg:#0a0018;--card:#1a0b2e;--line:rgba(255,255,255,.12);--txt:#fff;--mut:#c9a8e8;--gold:#ff2e88;--ora:#a855f7;--cyan:#00d4ff;--ok:#22c55e;color-scheme:dark;box-sizing:border-box}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(circle at 85% 0%,rgba(255,46,136,.30),transparent 45%),radial-gradient(circle at 0% 100%,rgba(0,212,255,.18),transparent 45%),linear-gradient(160deg,#2a0a4a,#0a0018 55%,#1a0033);background-attachment:fixed;color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ padding:env(safe-area-inset-top,0px) 0 calc(78px + env(safe-area-inset-bottom,0px))}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(10,0,24,.95);border-bottom:1px solid var(--line);
+ display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px}
+.sess{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:14px;min-width:0;flex:1 1 auto}
+.sess span{white-space:normal;overflow-wrap:anywhere;line-height:1.25}
+.dot{width:10px;height:10px;border-radius:50%;background:#555;flex:none}
+.dot.w{background:var(--gold)}.dot.g{background:var(--ok)}
+.chipbtn{background:var(--card);border:1px solid var(--line);color:#fff;border-radius:12px;padding:9px 14px;font:inherit;font-size:14px}
+main{max-width:640px;margin:0 auto;padding:16px}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:22px 20px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;transition:background .5s;
+ background:radial-gradient(circle at 85% 20%,rgba(255,46,136,.6),transparent 45%),radial-gradient(circle at 15% 90%,rgba(0,212,255,.35),transparent 50%),linear-gradient(135deg,#7c1d8f,#2a0a4a 60%,#12002b 100%)}
+.dots{display:flex;gap:8px;margin-top:6px}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer}.dots i.on{background:#fff;width:22px;border-radius:99px}
+.hero .big{position:absolute;right:14px;top:6px;font-size:96px;opacity:.9;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4));animation:floaty 3s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+.hero{animation:heroGlow 3s ease-in-out infinite}
+@keyframes heroGlow{0%,100%{box-shadow:0 0 0 rgba(255,46,136,0)}50%{box-shadow:0 0 34px rgba(255,46,136,.45)}}
+.thumb{transition:transform .25s}
+.card:hover .thumb,.card:active .thumb{transform:scale(1.04) rotate(-1deg)}
+.chip.on{background:linear-gradient(135deg,#a855f7,#ff2e88);border-color:#fff}
+nav button.on{color:#ff2e88}
+.badge{align-self:flex-start;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.12em}
+.hero h2{margin:0;font-size:28px;line-height:1.1;max-width:calc(100% - 92px)}
+.hero p{margin:0;color:#dfe3ff;font-size:15px;line-height:1.4;max-width:80%}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.play{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#ff2e88,#a855f7);color:#fff;border:0;border-radius:99px;padding:8px 22px 8px 8px;font:inherit;font-size:17px;font-weight:800}
+.play i{width:38px;height:38px;border-radius:50%;background:#fff;color:#ff2e88;display:grid;place-items:center;font-style:normal;font-size:16px}
+.ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:99px;padding:0 20px;font:inherit;font-size:16px;font-weight:700;min-height:54px}
+.search{margin:18px 0 12px;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:0 18px}
+.search input{flex:1;background:none;border:0;outline:0;color:#fff;font:inherit;font-size:16px;padding:16px 0}
+.chips{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid transparent;color:var(--mut);border-radius:99px;padding:12px 18px;font:inherit;font-size:15px;font-weight:700}
+.chip b{font-weight:600;opacity:.7;font-size:13px}
+.chip.on{border-color:var(--ora);color:#fff}
+h3.sec{display:flex;align-items:center;gap:10px;margin:22px 0 12px;font-size:20px}
+h3.sec small{margin-left:auto;color:var(--mut);font-weight:500;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+#grid>.card{display:flex;flex-direction:column;width:100%}
+#grid>.card>button.card{display:flex;flex-direction:column;width:100%}
+.card{background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.card[hidden]{display:none}
+.thumb{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden;display:grid;place-items:center;font-size:64px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.thumb em{position:absolute;left:6px;right:6px;bottom:8px;text-align:center;font-style:normal;font-size:13px;font-weight:900;letter-spacing:.04em;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.t1{background:radial-gradient(circle at 70% 25%,rgba(255,46,136,.7),transparent 50%),linear-gradient(135deg,#ff2e88,#7c3aed 55%,#00d4ff)}
+.t2{background:linear-gradient(135deg,#f472b6,#7c3aed 50%,#0891b2)}
+.t3{background:linear-gradient(135deg,#8a2a9a,#3a0f4a)}
+.t4{background:linear-gradient(135deg,#ff2e88,#4a0a2e)}
+.t5{background:linear-gradient(135deg,#00d4ff,#7c3aed)}
+.t6{background:linear-gradient(135deg,#ff2e88,#2a0a4a)}
+.t7{background:linear-gradient(135deg,#a855f7,#12002b)}
+.t8{background:linear-gradient(135deg,#ff2d95,#7c3aed 50%,#22d3ee)}
+/* cartelinha de bingo no thumb do card do Bingo (menu) — não é bola 8 */
+.mini-card{background:linear-gradient(#fffdf4,#ffd6ea);border:2px solid #ff2e88;border-radius:10px;padding:6px 7px 7px;width:66%;font-size:11px;line-height:1;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.mc-h{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-weight:900;font-size:14px;margin-bottom:4px}
+.mc-h .b{color:#0284c7}.mc-h .i{color:#db2777}.mc-h .n{color:#16a34a}.mc-h .g{color:#ea580c}.mc-h .o{color:#7c3aed}
+.mc-g{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}
+.mc-g i{display:grid;place-items:center;height:16px;background:#fff;border:1px solid #f0a6c8;border-radius:3px;color:#1a1a2e;font-style:normal;font-weight:800;font-size:10px}
+.mc-g i.hit{background:linear-gradient(#27d36d,#13903f);color:#fff;border-color:#9bffc4}
+.mc-g i.free{background:linear-gradient(#ff2e88,#a855f7);color:#fff;font-size:12px}
+.tag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.55);border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.08em}
+.name{display:flex;align-items:center;justify-content:center;height:22px;margin-top:8px;font-weight:700;font-size:14px;text-align:center}
+.name small{color:var(--mut);font-weight:700;font-size:14px;white-space:nowrap}
+.test{display:flex;align-items:center;justify-content:center;height:20px;margin-top:2px;color:var(--gold);font-size:14px;font-weight:700;background:none;border:0;padding:0;font-family:inherit}
+.empty{color:var(--mut);padding:24px 0;text-align:center}
+/* conexão */
+.panel h2{margin:6px 0 4px;font-size:26px;color:var(--gold)}
+.panel p{color:var(--mut);line-height:1.45}
+label{display:block;margin:18px 0 6px;font-weight:700}
+.in{width:100%;font:inherit;font-size:18px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#fff}
+.go{width:100%;margin-top:12px;font:inherit;font-size:18px;font-weight:800;padding:15px;border:0;border-radius:12px;background:linear-gradient(135deg,#ff2e88,#a855f7);color:#fff}
+/* 3 botões da aba Conexão: Conectar / Jogar / Abrir TikTok, lado a lado, menores */
+.conn-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.conn-actions button{flex:1 1 0;min-width:92px;min-height:44px;padding:10px 6px;font:inherit;font-size:15px;font-weight:800;border:0;border-radius:12px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conn-actions .go{width:auto;margin-top:0}
+.btn-play{background:#4CAF7A;color:#fff}
+.btn-tiktok{background:#22263a;color:#fff;border:1px solid var(--line)}
+.linked{margin:18px 0 6px;font:inherit;font-size:18px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#fff}
+.linked b{color:var(--gold)}
+.swap{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;font-weight:700;padding:8px 0;cursor:pointer;text-decoration:underline}
+.chosen{margin-top:14px;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.5);color:#bbf7d0;border-radius:12px;padding:12px 14px;font-weight:800;line-height:1.4}
+.st{margin-top:14px;font-weight:700;min-height:26px}
+.diagout{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.6;white-space:pre-line}
+.diagout b{color:var(--gold)}
+.err{color:#ff8a80}
+ol{line-height:1.7;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 36px;margin-top:22px;color:#dfe3ff}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+/* barra de baixo */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(10,0,24,.97);border-top:1px solid var(--line);display:flex;
+ padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:none;border:0;color:var(--mut);font:inherit;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0}
+nav button span{font-size:24px}
+nav button.on{color:var(--ora)}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:9;background:#222;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s}
+#toast.on{opacity:1}
+/* ---------- planos premium (so #plansWrap) ---------- */
+.planwrap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+.planwrap h3{margin:0 0 8px;font-size:18px}
+.planwrap p{color:var(--mut);line-height:1.45;margin:6px 0}
+#plansWrap{position:relative;overflow:hidden;border:1px solid rgba(255,46,136,.45);border-radius:16px;padding:10px 10px 9px;background:radial-gradient(circle at 90% 0%,rgba(255,46,136,.28),transparent 42%),radial-gradient(circle at 0% 100%,rgba(0,212,255,.14),transparent 45%),linear-gradient(165deg,#2a0a4a,#12002b 60%);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#plansWrap .prem-head{text-align:center;margin-bottom:7px}
+#plansWrap .prem-badge{display:inline-block;background:linear-gradient(135deg,#ffd166,#ff2e88);color:#2a0a2e;border-radius:99px;padding:2px 10px;font-size:10.5px;font-weight:900;letter-spacing:.08em}
+#plansWrap h3{font-size:19px;margin:5px 0 2px;line-height:1.1}
+#plansWrap .prem-head p{margin:0 auto;max-width:460px;font-size:12px;line-height:1.3}
+#plansWrap .free-strip{display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.5);color:#bbf7d0;border-radius:10px;padding:6px 8px;font-weight:800;font-size:12px;line-height:1.25}
+#plansWrap .unlock-title{margin:9px 0 5px;font-size:12px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;color:#fff;text-align:center}
+#plansWrap .unlock{display:grid;grid-template-columns:1fr;gap:6px}
+@media(min-width:520px){#plansWrap .unlock{grid-template-columns:1.35fr 1fr}}
+#plansWrap .unlock-card{background:rgba(10,0,24,.55);border:1px solid var(--line);border-radius:12px;padding:8px 9px}
+#plansWrap .unlock-card.mundo{border-color:rgba(255,209,102,.55);background:linear-gradient(160deg,rgba(255,140,0,.18),rgba(10,0,24,.55) 60%)}
+#plansWrap .unlock-card h4{margin:0 0 2px;font-size:14px}
+#plansWrap .unlock-card p{margin:0;font-size:11.5px;line-height:1.3}
+#plansWrap .game-chips{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 0;padding:0}
+#plansWrap .game-chips li{background:rgba(168,85,247,.18);border:1px solid rgba(168,85,247,.45);border-radius:99px;padding:2px 7px;font-size:10.5px;font-weight:700;color:#f3e8ff;line-height:1.25}
+#plansWrap .mundo-feats{list-style:none;margin:5px 0 0;padding:0}
+#plansWrap .mundo-feats li{font-size:11.5px;line-height:1.3;color:#ffe9c9;padding:1px 0 1px 16px;position:relative}
+#plansWrap .mundo-feats li::before{content:"★";position:absolute;left:1px;color:#ffd166;font-weight:900}
+.plans{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:6px;padding-top:8px}
+#plansWrap .shared-feat{text-align:center;font-size:11.5px;font-weight:800;color:#dfe3ff;margin:2px 0 0}
+@media(min-width:600px){.plans{gap:10px}}
+.plan{position:relative;background:rgba(10,0,24,.72);border:2px solid var(--line);border-radius:12px;padding:12px 5px 8px;text-align:center;display:flex;flex-direction:column;gap:3px;min-width:0}
+.plan b{display:block;font-size:12.5px;line-height:1.2}
+.plan .tagline{color:var(--mut);font-size:10px;line-height:1.2}
+.plan .pr{font-size:19px;font-weight:900;color:#ff5ca8;margin:1px 0 0;line-height:1;white-space:nowrap}
+.plan .perday{color:var(--mut);font-size:10px;line-height:1.2}
+.plan .dur{align-self:center;background:rgba(168,85,247,.2);border:1px solid rgba(168,85,247,.55);border-radius:99px;padding:2px 6px;font-size:10px;font-weight:800;color:#fff;line-height:1.2}
+.plan .ideal{color:#dfe3ff;font-size:11.5px;line-height:1.3;margin:1px 0}
+.plan-feats{list-style:none;margin:4px 0 0;padding:5px 0 0;border-top:1px solid var(--line);text-align:left}
+.plan-feats li{font-size:11.5px;line-height:1.3;color:#dfe3ff;padding:1px 0 1px 17px;position:relative}
+.plan-feats li::before{content:"✓";position:absolute;left:1px;color:var(--ok);font-weight:900}
+.plan button{width:100%;margin-top:auto;min-height:38px;background:linear-gradient(135deg,#ff2e88,#a855f7);border:0;color:#fff;border-radius:10px;padding:8px 2px;font:inherit;font-size:12px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(255,46,136,.35)}
+.plan button:active{transform:scale(.98)}
+.plan.hot{border:2px solid #ffd166;background:linear-gradient(170deg,#4a0a3a,#12002b 58%);box-shadow:0 0 0 2px rgba(255,209,102,.22),0 8px 20px rgba(255,46,136,.35);z-index:1}
+@media(min-width:600px){.plan.hot{transform:scale(1.03)}}
+.plan.hot .pr{color:#ffd166}
+.plan.hot button{background:linear-gradient(135deg,#ffd166,#ff2e88);color:#2a0a2e;box-shadow:0 4px 14px rgba(255,209,102,.4)}
+.plan .rec{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#ffd166,#ff2e88);color:#2a0a2e;border-radius:99px;padding:2px 7px;font-size:9px;font-weight:900;letter-spacing:.03em;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.45)}
+#plansWrap .premium-card{display:flex;align-items:center;gap:8px;margin-top:6px;border:2px solid #ffd166;border-radius:12px;padding:8px 10px;background:linear-gradient(135deg,rgba(255,209,102,.22),rgba(255,46,136,.18) 55%,rgba(10,0,24,.72));box-shadow:0 6px 16px rgba(255,209,102,.25)}
+#plansWrap .premium-card .pc-info{flex:1;min-width:0;text-align:left}
+#plansWrap .premium-card b{font-size:14px}
+#plansWrap .premium-card p{margin:1px 0 0;font-size:11px;line-height:1.3;color:#ffe9c9}
+#plansWrap .premium-card .pc-price{text-align:center}
+#plansWrap .premium-card .pr{font-size:20px;font-weight:900;color:#ffd166;line-height:1;white-space:nowrap}
+#plansWrap .premium-card .perday{font-size:10px;color:var(--mut)}
+#plansWrap .premium-card button{background:linear-gradient(135deg,#ffd166,#ff2e88);border:0;color:#2a0a2e;border-radius:10px;padding:10px 12px;font:inherit;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}
+#plansWrap .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:3px 10px;margin-top:8px;color:var(--mut);font-size:11px;font-weight:700;text-align:center;line-height:1.3}
+#plansWrap .tier-title{text-align:center;font-weight:900;letter-spacing:.05em;text-transform:uppercase;border-radius:12px;line-height:1.15}
+#plansWrap .tier-plus{margin:10px 0 0;padding:8px 6px;font-size:21px;color:#fff;background:linear-gradient(135deg,#ff2e88,#a855f7);box-shadow:0 6px 16px rgba(255,46,136,.4);text-shadow:0 2px 6px rgba(0,0,0,.35)}
+#plansWrap .tier-plus small{display:block;font-size:11px;font-weight:800;letter-spacing:.02em;text-transform:none;opacity:.95;margin-top:1px}
+#plansWrap .tier-premium{margin:12px 0 0;padding:10px 6px;font-size:25px;color:#2a0a2e;background:linear-gradient(135deg,#ffd166,#ff9e2e 55%,#ff2e88);border:2px solid #ffe9a8;box-shadow:0 8px 22px rgba(255,209,102,.5)}
+#plansWrap .tier-premium small{display:block;font-size:11.5px;font-weight:900;letter-spacing:.02em;text-transform:none;margin-top:1px}
+#plansWrap .tier-info{margin-top:6px}
+#plansWrap .plans{margin-top:8px}
+.qrbox{text-align:center;margin-top:12px}
+.qrbox img{width:220px;height:220px;background:#fff;border-radius:12px;padding:8px}
+.copybox{width:100%;font:inherit;font-size:13px;padding:10px;border-radius:10px;border:1px solid var(--line);background:#0a0018;color:#fff;word-break:break-all}
+.authrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.authrow button{flex:1;min-width:120px;padding:12px;border:0;border-radius:12px;font:inherit;font-weight:800;cursor:pointer}
+.btn-gold{background:linear-gradient(135deg,#ff2e88,#a855f7);color:#fff}
+.btn-dark{background:#22263a;color:#fff;border:1px solid var(--line)}
+.btn-google{background:#fff;color:#111}
+.userline{font-size:14px;color:var(--mut);line-height:1.6;white-space:pre-line}
+/* ---------- logo LIVE INTERATIVA TTK ---------- */
+.brand{margin:2px 0 14px}
+.brand img{width:180px;max-width:45%;height:auto;display:block;margin:0 auto;border-radius:16px}
+@media(min-width:700px){.brand img{width:260px;max-width:60%}}
+.gate-logo{display:flex;justify-content:center;margin:8px 0 2px}
+.gate-logo img{width:180px;max-width:45%;height:auto;border-radius:16px}
+@media(min-width:700px){.gate-logo img{width:260px;max-width:60%}}
+/* ---------- tela de login na entrada ---------- */
+#loginGate{display:none;max-width:640px;margin:0 auto;padding:26px 16px 40px}
+body.locked #loginGate{display:block}
+body.locked .top,body.locked main,body.locked nav{display:none!important}
+.gate-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:10px}
+.gate-card h1{font-size:24px;margin:4px 0 6px}
+.gate-card p{color:var(--mut);line-height:1.5;margin:6px 0}
+.gate-card .in{margin-bottom:2px}
+.demo-link{display:block;text-align:center;margin-top:16px;color:var(--gold);font-weight:700;text-decoration:none}
+[hidden]{display:none!important}
+
+/* Ajuste para todos os celulares (2026-12-11): capas ocupam a largura
+   inteira da coluna em qualquer aparelho/DPI. */
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#grid>.card,#grid>.card>button.card{min-width:0}
+.thumb{width:100%}
+.name small{white-space:normal}
+.hero .big img{width:148px;height:196px;object-fit:cover;object-position:top;border-radius:18px;border:3px solid rgba(255,255,255,.9);box-shadow:0 10px 28px rgba(0,0,0,.45);display:block}
+@media (max-width:400px){
+  main{padding:12px}
+  .grid{gap:10px}
+  .hero{padding:18px 16px;min-height:210px}
+  .hero h2{font-size:23px}
+  .hero p{font-size:14px;max-width:72%}
+  .hero .big{right:8px}
+  .hero .big img{width:104px;height:146px}
+  .thumb{font-size:48px}
+  .name small{font-size:13px}
+}
+
+/* Parte da Boquenilce no quadro de cima: quadrado branco, letras bem visiveis */
+.hero.claro{background:linear-gradient(160deg,#ffffff,#ffe9f4 70%,#ffd7ea)!important}
+.hero.claro h2{color:#2a0a4a}
+.hero.claro p{color:#4a3a5a;font-weight:600}
+.hero.claro .badge{background:#ff2e88;color:#fff;border-color:#ff2e88}
+.hero.claro .ghost{background:rgba(42,10,74,.08);border-color:rgba(42,10,74,.35);color:#2a0a4a}
+.hero.claro .dots i{background:rgba(42,10,74,.25)}
+.hero.claro .dots i.on{background:#ff2e88}
+
+.hero.claro h2{max-width:60%;font-size:26px}
+.hero.claro p{max-width:58%}
+.hero.claro .big img{width:132px;height:182px}
+@media (max-width:400px){.hero.claro h2{font-size:22px;max-width:58%}.hero.claro .big img{width:104px;height:146px}}
+
+.hero.claro .big img{width:168px;height:190px;object-fit:cover;object-position:top;border:0;border-radius:0;box-shadow:none}
+@media (max-width:400px){.hero.claro .big img{width:128px;height:150px}}
+
+.perfil{background:#0d1526;border-color:#1e2a44}
+.pf-head{display:flex;gap:14px;align-items:center}
+.pf-avatar{width:72px;height:72px;border-radius:18px;background:#1c2f4d;display:grid;place-items:center;font-size:36px;flex:none}
+.pf-name{font-size:24px;font-weight:800;color:#fff}
+.pf-room{color:#9fb3cc;font-size:14px;margin:2px 0 6px}
+.pf-vip{background:#123a63;color:#4db2ff;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:700}
+.pf-sec{letter-spacing:.08em;font-size:15px;margin:20px 0 10px}
+.pf-card{background:#16233c;border:1px solid #22345a;border-radius:16px;padding:16px;margin-bottom:12px}
+.pf-row{display:flex;justify-content:space-between;gap:10px;color:#fff}
+.pf-row.small{color:#9fb3cc;font-size:13px;margin-top:8px}
+.pf-bar{height:10px;background:#2a3a5c;border-radius:99px;margin-top:12px;overflow:hidden}
+.pf-bar i{display:block;height:100%;border-radius:99px;width:100%}
+.pf-bar i.green{background:#22c55e}.pf-bar i.purple{background:#a855f7}
+.green-t{color:#22c55e}.purple-t{color:#c084fc}
+.pf-ativo{background:#14532d;color:#4ade80;border-radius:99px;padding:3px 12px;font-size:12px;font-weight:800}
+.pf-days{font-size:28px;font-weight:800;color:#fff;margin-top:10px}
+.pf-item{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-top:1px solid #22345a;color:#fff;font:inherit;font-size:16px;padding:18px 2px;text-align:left;cursor:pointer}
+.pf-item.sair{color:#f87171;justify-content:flex-start;gap:8px}
+</style>
+</head>
+<body class="locked">
+
+<!-- Tela de login na entrada: aparece primeiro; só depois de entrar a pessoa vê os jogos -->
+<section id="loginGate">
+ <div class="gate-logo"><img src="/logo.png" alt="LIVE INTERATIVA TTK"></div>
+ <div class="gate-card">
+  <h1>Entre para jogar 🎮</h1>
+  <p>Faça login com o seu e-mail ou celular, ou entre com o Google (Gmail). Depois de entrar, você vê os 12 jogos. Quem já entrou antes entra direto, sem pedir login de novo.</p>
+  <label for="lgName">Seu nome (só para criar a conta)</label>
+  <input class="in" id="lgName" placeholder="Seu nome" autocomplete="name">
+  <label for="lgContact">E-mail ou celular</label>
+  <input class="in" id="lgContact" placeholder="voce@gmail.com ou (11) 99999-9999" autocomplete="username" autocapitalize="off">
+  <label for="lgPass">Senha</label>
+  <input class="in" id="lgPass" type="password" placeholder="Sua senha" autocomplete="current-password">
+  <div class="authrow">
+   <button class="btn-gold" id="lgLogin" type="button">Entrar</button>
+   <button class="btn-dark" id="lgRegister" type="button">Criar conta</button>
+  </div>
+  <div class="authrow"><button class="btn-google" id="lgGoogle" type="button">G Entrar com Google (Gmail)</button></div>
+  <div class="st" id="lgMsg"></div>
+  <p>Você tem 30 minutos grátis todo dia, em qualquer jogo. Acabou hoje? Amanhã renova — ou escolha um plano na aba 💳 Planos.</p>
+ </div>
+ <a class="demo-link" href="/jogo?demo=1&audio=1">▶ Ver demonstração (sem login)</a>
+</section>
+
+<div class="top">
+ <div class="sess"><i class="dot" id="dot"></i><span id="sess">Nenhuma sessão ativa</span></div>
+ <div style="display:flex;gap:8px;flex:none">
+  <button class="chipbtn" id="linkbtn">🔗 Conectar</button>
+ </div>
+</div>
+
+<main>
+ <section id="tab-games">
+  <div class="brand"><img src="/logo.png" alt="LIVE INTERATIVA TTK"></div>
+  <div class="hero" id="hero">
+   <div class="big" id="heroBig">💰</div>
+   <div class="badge" id="heroBadge">NOVO JOGO</div>
+   <h2 id="heroTitle">Quiz dos Pontos</h2>
+   <p id="heroDesc">Perguntas brasileiras. Seu chat vota com A, B, C ou D e o apresentador narra tudo.</p>
+   <div class="btns">
+    <button class="play" id="heroPlay"><i>▶</i>Jogar agora</button>
+    <button class="ghost" id="heroTest">Testar</button>
+   </div>
+   <div class="dots" id="heroDots"></div>
+  </div>
+
+  <div class="search"><span>🔍</span><input id="q" placeholder="Pesquisar jogos" autocomplete="off"></div>
+  <div class="chips" id="chips">
+   <button class="chip on" data-c="all">🎮 Todos os jogos <b id="n-all">12</b></button>
+   <button class="chip" data-c="mundo3d">🍊 Mundo 3D <b id="n-mundo3d">2</b></button>
+   <button class="chip" data-c="quiz">❓ Quiz <b id="n-quiz">1</b></button>
+   <button class="chip" data-c="draw">✏️ Desenho <b id="n-draw">1</b></button>
+   <button class="chip" data-c="bingo">🎲 Bingo <b id="n-bingo">1</b></button>
+   <button class="chip" data-c="arena">⚔️ Arena <b id="n-arena">1</b></button>
+   <button class="chip" data-c="pipas">🪁 Pipas <b id="n-pipas">1</b></button>
+   <button class="chip" data-c="caca">🔍 Caça-Palavras <b id="n-caca">1</b></button>
+   <button class="chip" data-c="forca">🪢 Forca <b id="n-forca">1</b></button>
+   <button class="chip" data-c="stop">🛑 Stop <b id="n-stop">1</b></button>
+   <button class="chip" data-c="corrida">🏎️ Corrida <b id="n-corrida">1</b></button>
+   <button class="chip" data-c="foto">🎨 Desenha sua foto <b id="n-foto">1</b></button>
+  </div>
+
+  <h3 class="sec">🎮 Jogos <small id="count">12 jogos</small></h3>
+  <div class="grid" id="grid">
+   <div class="card" data-c="mundo3d" data-n="boquenilce mundo 3d beco live fala chat presentes">
+    <button class="card" id="cardMundo3d">
+     <div class="thumb t8" style="background-image:linear-gradient(rgba(10,0,24,.05),rgba(10,0,24,.55)),url(/boquenilce-foto.jpg);background-size:cover;background-position:center 18%"><span class="tag">NOVO</span><em>BOQUENILCE — MUNDO 3D</em></div>
+     <div class="name"><small>Ela fala com o chat</small></div>
+    </button>
+    <button class="test" id="cardMundo3dTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="mundo3d" data-n="cris e greg mundo 3d cidade rua live fala chat presentes bicicleta policia">
+    <button class="card" id="cardCrisGreg">
+     <div class="thumb t8" style="background-image:linear-gradient(rgba(10,0,24,.05),rgba(10,0,24,.55)),url(/card-crisgreg.jpg);background-size:cover;background-position:center"><span class="tag">NOVO</span><em>CRIS E GREG — MUNDO 3D</em></div>
+     <div class="name"><small>Eles falam com o chat</small></div>
+    </button>
+    <button class="test" id="cardCrisGregTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="quiz" data-n="quiz dos pontos perguntas">
+    <button class="card" id="cardQuiz">
+     <div class="thumb t1"><span class="tag">QUIZ</span>💰<em>QUIZ DO MILHÃO</em></div>
+     <div class="name"><small>Chat vs Quiz</small></div>
+    </button>
+    <button class="test" id="cardTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="draw" data-n="adivinha o desenho desenhar palpite">
+    <button class="card" id="cardDraw">
+     <div class="thumb t2"><span class="tag">DESENHO</span>✏️<em>ADIVINHA O DESENHO</em></div>
+     <div class="name"><small>Chat vs Desenho</small></div>
+    </button>
+    <button class="test" id="cardDrawTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="bingo" data-n="bingo da live bolas cartela">
+    <button class="card" id="cardBingo">
+     <div class="thumb t3"><span class="tag">BINGO</span><div class="mini-card"><div class="mc-h"><span class="b">B</span><span class="i">I</span><span class="n">N</span><span class="g">G</span><span class="o">O</span></div><div class="mc-g"><i class="hit">7</i><i>22</i><i>34</i><i>48</i><i>63</i><i>12</i><i class="hit">18</i><i>40</i><i>55</i><i>71</i><i>3</i><i>27</i><i class="free">★</i><i>44</i><i>59</i><i>9</i><i>19</i><i>38</i><i class="hit">52</i><i>68</i><i>15</i><i>25</i><i>41</i><i>57</i><i class="hit">74</i></div></div><em>BINGO DA LIVE</em></div>
+     <div class="name"><small>Chat vs Bingo</small></div>
+    </button>
+    <button class="test" id="cardBingoTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="arena" data-n="arena da treta lutadores comentarios">
+    <button class="card" id="cardArena">
+     <div class="thumb t4"><span class="tag">ARENA</span>⚔️<em>ARENA DA TRETA</em></div>
+     <div class="name"><small>Chat vs Arena</small></div>
+    </button>
+    <button class="test" id="cardArenaTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="pipas" data-n="duelo de pipas cortar subir ceu">
+    <button class="card" id="cardPipas">
+     <div class="thumb t5"><span class="tag">PIPAS</span>🪁<em>DUELO DE PIPAS</em></div>
+     <div class="name"><small>Chat vs Pipas</small></div>
+    </button>
+    <button class="test" id="cardPipasTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="caca" data-n="caca palavras grade letras verbos">
+    <button class="card" id="cardCaca">
+     <div class="thumb t6"><span class="tag">PALAVRAS</span>🔍<em>CAÇA-PALAVRAS</em></div>
+     <div class="name"><small>Chat vs Palavras</small></div>
+    </button>
+    <button class="test" id="cardCacaTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="forca" data-n="forca do chat letra palavra profissoes">
+    <button class="card" id="cardForca">
+     <div class="thumb t7"><span class="tag">FORCA</span>🪢<em>FORCA DO CHAT</em></div>
+     <div class="name"><small>Chat vs Forca</small></div>
+    </button>
+    <button class="test" id="cardForcaTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="stop" data-n="stop do chat letra categoria nome animal pais comida esporte">
+    <button class="card" id="cardStop">
+     <div class="thumb t8"><span class="tag">STOP</span>🛑<em>STOP DO CHAT</em></div>
+     <div class="name"><small>Chat vs Stop</small></div>
+    </button>
+    <button class="test" id="cardStopTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="corrida" data-n="corrida do chat carro moto acelerar chegada">
+    <button class="card" id="cardCorrida">
+     <div class="thumb t5"><span class="tag">CORRIDA</span>🏎️<em>CORRIDA DO CHAT</em></div>
+     <div class="name"><small>Chat vs Corrida</small></div>
+    </button>
+    <button class="test" id="cardCorridaTest">▶ Ver teste</button>
+   </div>
+   <div class="card" data-c="foto" data-n="desenha sua foto pintor retrato fila rosa paris">
+    <button class="card" id="cardFoto">
+     <div class="thumb t2"><span class="tag">NOVO</span>🎨<em>DESENHA SUA FOTO 🌹</em></div>
+     <div class="name"><small>Comente EU e entre na fila</small></div>
+    </button>
+    <button class="test" id="cardFotoTest">▶ Ver teste</button>
+   </div>
+  </div>
+  <div class="empty" id="none" hidden>Nenhum jogo encontrado.</div>
+ </section>
+
+ <section id="tab-conn" class="panel" hidden>
+  <h2>Conectar com a live</h2>
+  <p>Digite seu @ do TikTok na primeira vez. Depois ele fica vinculado e você não precisa digitar de novo.</p>
+  <div id="connForm">
+   <label for="u">Seu @ do TikTok</label>
+   <input class="in" id="u" placeholder="@seuusuario" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
+  </div>
+  <div id="connLinked" hidden>
+   <div class="linked">Conta vinculada: <b id="linkedName"></b></div>
+   <button class="swap" id="swap" type="button">Trocar conta</button>
+  </div>
+  <div class="chosen" id="chosenGame" hidden></div>
+  <div class="conn-actions">
+   <button class="go" id="conn">Conectar</button>
+   <button class="btn-play" id="playBtn" type="button">▶ Jogar</button>
+   <button class="btn-tiktok" id="openTikTok" type="button">♪ Abrir TikTok</button>
+  </div>
+  <button class="go" id="diagBtn" type="button" style="background:#22263a;color:#fff;border:1px solid var(--line)">🔍 Testar conexão</button>
+  <div class="st" id="st"></div>
+  <div class="diagout" id="diagOut" hidden></div>
+
+  <div id="configBox" style="margin-top:18px;border-top:1px solid var(--line);padding-top:14px">
+  <h2>⚙️ Configure aqui o seu jogo</h2>
+  <p>Deixe do seu jeito: com voz ou sem voz, com narrador ou sem narrador. Vale para todos os jogos e fica salvo neste aparelho.</p>
+  <div class="planwrap">
+   <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0">
+    <div><b>🔊 Voz</b><p style="margin:2px 0 0">A voz dos jogos ligada ou desligada.</p></div>
+    <button class="chipbtn" id="cfgVoz" type="button" style="min-width:96px;font-weight:800">Ligada</button>
+   </div>
+   <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)">
+    <div><b>🎙️ Narrador</b><p style="margin:2px 0 0">O narrador anuncia o jogo, saúda quem entra e agradece presente.</p></div>
+    <button class="chipbtn" id="cfgNarrador" type="button" style="min-width:96px;font-weight:800">Desligado</button>
+   </div>
+   <button class="go" id="cfgTestVoice" type="button" style="background:#22263a;color:#fff;border:1px solid var(--line)">🔊 Testar a voz</button>
+   <button class="go" id="cfgTestGame" type="button" style="background:#22263a;color:#fff;border:1px solid var(--line)">🎮 Testar jogo</button>
+   <div class="st" id="cfgMsg"></div>
+  </div>
+  <button class="go" id="cfgStartLive" type="button">🔴 Começar live agora</button>
+  <p class="note">Conecta no seu @ do TikTok aqui em cima e começa a live.</p>
+  </div>
+  <ol>
+   <li>Digite seu @ e toque em <b>Conectar</b> — na primeira vez ele fica salvo e vinculado.</li>
+   <li>Abra o TikTok e entre <b>ao vivo</b> (compartilhar tela).</li>
+   <li>Volte aqui. Quando aparecer <b>ao vivo ✅</b> no topo, vá em <b>Jogos</b> e toque num jogo: abre esta tela com as <b>⚙️ Configurações</b> antes de entrar.</li>
+   <li>Aqui nesta tela, em <b>⚙️ Configurações</b>, você escolhe se quer com voz e com narrador (o narrador já vem ligado) e depois toca em <b>▶ Jogar</b>.</li>
+  </ol>
+  <p class="note">Ative o modo Não Perturbe: o compartilhamento de tela mostra tudo que aparecer no celular.</p>
+  <p class="note">O acesso é por conta: faça login e escolha um plano na aba 💳 Planos. Os jogos em si não mostram nada de pagamento na tela da live.</p>
+ </section>
+
+
+ <section id="tab-plans" class="panel" hidden>
+  <h2>Sua conta e planos</h2>
+  <p>Quem usa o sistema para fazer a live entra com uma conta. Os 30 minutos grátis de todo dia e o plano pago ficam guardados na sua conta — quando voltar e entrar de novo, o sistema já reconhece você. Nada disso aparece na tela do jogo que vai para a live.</p>
+  <div class="planwrap" id="authBox">
+   <h3>Entrar com e-mail ou celular</h3>
+   <p>Use o seu e-mail (o Gmail serve) ou o seu celular com DDD, e crie uma senha. Depois é só entrar com os mesmos dados.</p>
+   <label for="accName">Seu nome</label>
+   <input class="in" id="accName" placeholder="Seu nome" autocomplete="name">
+   <label for="accContact">E-mail ou celular</label>
+   <input class="in" id="accContact" placeholder="voce@gmail.com ou (11) 99999-9999" autocomplete="username" autocapitalize="off">
+   <label for="accPass">Senha</label>
+   <input class="in" id="accPass" type="password" placeholder="Crie uma senha" autocomplete="current-password">
+   <div class="authrow">
+    <button class="btn-gold" id="accLogin" type="button">Entrar</button>
+    <button class="btn-dark" id="accRegister" type="button">Criar conta</button>
+   </div>
+   <div class="authrow"><button class="btn-google" id="accGoogle" type="button">G Entrar com Google (Gmail)</button></div>
+   <div class="st" id="accMsg"></div>
+  </div>
+  <div class="planwrap perfil" id="loggedBox" hidden>
+   <div class="pf-head">
+    <div class="pf-avatar">👤</div>
+    <div class="pf-id">
+     <div class="pf-name" id="accHello"></div>
+     <div class="pf-room" id="pfRoom"></div>
+     <span class="pf-vip" id="pfVip" hidden>Jogador VIP</span>
+    </div>
+   </div>
+   <div style="height:14px"></div>
+   <div class="pf-card">
+    <div class="pf-row"><b>🎁 Plano gratuito</b><b id="pfFreeTxt">30 / 30 min</b></div>
+    <div class="pf-bar"><i id="pfFreeBar" class="green"></i></div>
+    <div class="pf-row small"><span id="pfFreeUsed">0 min utilizados</span><span class="green-t">Renova à meia-noite</span></div>
+   </div>
+   <div class="pf-card" id="pfVipCard" hidden>
+    <div class="pf-row"><b>👑 Plano VIP</b><span class="pf-ativo">ATIVO</span></div>
+    <div class="pf-days" id="pfVipDays"></div>
+    <div class="pf-bar"><i id="pfVipBar" class="purple"></i></div>
+    <div class="pf-row small"><span id="pfVipUsed"></span><span class="purple-t" id="pfVipPlan"></span></div>
+    <div class="pf-row small"><span id="pfVipEnd"></span></div>
+   </div>
+   <div class="userline" id="accStatus" hidden></div>
+   <button class="pf-item" id="pfDados" type="button">👤 Dados da conta <span>›</span></button>
+   <div class="userline" id="accInfo" hidden></div>
+   <button class="pf-item" id="pfPlano" type="button">👑 Meu plano <span>›</span></button>
+   <div id="pfPlanoBox" hidden><div class="userline" id="pfPlanoTxt"></div></div>
+   <button class="pf-item" id="pfHist" type="button">🕐 Histórico de minutos <span>›</span></button>
+   <div class="userline" id="pfHistBox" hidden></div>
+   <button class="pf-item sair" id="accLogout" type="button">🚪 Sair da conta</button>
+  </div>
+  <div class="planwrap" id="plansWrap">
+   <div class="prem-head">
+    <h3>Planos</h3>
+    <p>Pagou no Pix, o acesso libera sozinho na hora.</p>
+   </div>
+   <div class="free-strip">🎁 30 minutos grátis todo dia, em qualquer jogo — renova à meia-noite</div>
+   <div class="tier-title tier-plus">🎮 Plano Plus<small>somente jogos 2D</small></div>
+   <div class="plans">
+    <div class="plan">
+     <b>🕐 1 hora e meia</b>
+     <span class="tagline">pra testar</span>
+     <div class="pr">R$ 1,49</div>
+     <span class="dur">acesso 1h30</span>
+     <button data-plan="1h" type="button">Escolher</button>
+    </div>
+    <div class="plan">
+     <b>📅 7 dias</b>
+     <span class="tagline">custo-benefício</span>
+     <div class="pr">R$ 4,99</div>
+     <span class="perday">só R$ 0,71 por dia</span>
+     <span class="dur">acesso 7 dias</span>
+     <button data-plan="7d" type="button">Escolher</button>
+    </div>
+    <div class="plan hot">
+     <span class="rec">🏆 MAIS COMPRADO</span>
+     <b>🗓️ 30 dias</b>
+     <span class="tagline">pra usar sempre</span>
+     <div class="pr">R$ 14,99</div>
+     <span class="perday">só R$ 0,50 por dia</span>
+     <span class="dur">acesso 30 dias</span>
+     <button data-plan="30d" type="button">Escolher</button>
+    </div>
+   </div>
+   <div class="unlock-card tier-info">
+    <h4>🎮 O que vem no Plus</h4>
+    <p>Os 10 jogos 2D pro chat jogar junto, sem limite de partidas:</p>
+    <ul class="game-chips">
+     <li>❓ Quiz dos Pontos</li><li>✏️ Adivinha o Desenho</li><li>🎲 Bingo</li>
+     <li>⚔️ Arena da Treta</li><li>🪁 Duelo de Pipas</li><li>🔍 Caça-Palavras</li>
+     <li>🪢 Forca do Chat</li><li>🛑 Stop do Chat</li><li>🏎️ Corrida do Chat</li><li>🎨 Desenha sua foto</li>
+    </ul>
+   </div>
+   <div class="tier-title tier-premium">💎 Plano Premium 💎<small>jogos 2D inclusos + Mundo 3D</small></div>
+   <div class="premium-card">
+    <div class="pc-info"><b>💎 Premium 30 dias</b><p>Jogos 2D inclusos + Boquenilce Mundo 3D sem limite</p></div>
+    <div class="pc-price"><div class="pr">R$ 29,99</div><span class="perday">só R$ 1,00 por dia</span></div>
+    <button data-plan="premium30" type="button">Escolher</button>
+   </div>
+   <div class="unlock-card mundo tier-info">
+    <h4>🍊 O que vem no Premium</h4>
+    <p>Tudo do Plus (os 10 jogos 2D) <b>+ Boquenilce — Mundo 3D</b> na sua live:</p>
+    <ul class="mundo-feats">
+     <li>Responde o chat pelo nome, com a voz dela</li>
+     <li>Reage aos presentes na hora</li>
+     <li>Saúda quem entra na live</li>
+    </ul>
+   </div>
+   <div class="trust"><span>⚡ Liberação automática</span><span>💠 Pagamento no Pix</span><span>🚫 Sem renovação automática</span></div>
+   <p style="text-align:center;font-size:11px;opacity:.75;margin:6px 0 0">No Pix, o pagamento aparece no nome do desenvolvedor: Francisco Cleiton Linhares da Silva.</p>
+   <div class="qrbox" id="payBox" hidden>
+    <h3 id="payTitle"></h3>
+    <img id="payQr" alt="QR Code Pix" hidden>
+    <p>Escaneie o QR Code no app do seu banco, ou copie o código Pix abaixo e cole no app:</p>
+    <textarea class="copybox" id="payCode" rows="4" readonly></textarea>
+    <div class="authrow">
+     <button class="btn-gold" id="payCopy" type="button">Copiar código Pix</button>
+     <button class="btn-dark" id="payPaid" type="button">Já paguei, avisar o Cleiton</button>
+    </div>
+    <div class="st" id="payMsg"></div>
+   </div>
+   <div class="st" id="planMsg"></div>
+  </div>
+  <div class="planwrap" id="adminBox" hidden>
+   <h3>Quem usou e quem pagou (só o Cleiton)</h3>
+   <p>Lista de contas gravadas no servidor: nome, e-mail/celular, quanto do teste grátis usou, qual plano pagou e até quando vale. O Cleiton aprova aqui quem avisou que pagou.</p>
+   <label for="adminKey">Chave de admin (se tiver uma no Render)</label>
+   <input class="in" id="adminKey" placeholder="opcional" autocomplete="off">
+   <div class="authrow"><button class="btn-dark" id="usersBtn" type="button">Ver quem usou</button></div>
+   <div class="userline" id="usersList"></div>
+  </div>
+ </section>
+</main>
+
+<nav>
+ <button id="nav-games" class="on"><span>🎮</span>Jogos</button>
+ <button id="nav-plans"><span>💳</span>Planos</button>
+ <button id="nav-perfil"><span>👤</span>Perfil</button>
+</nav>
+<div id="toast"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+/* Conexão genérica: qualquer streamer digita o @ dele na primeira vez — é
+   isso que permite vender o sistema para outros jogadores. NENHUM @ é
+   fixado no código.
+   Modelo "conta vinculada" (como no print que o usuário mostrou): o @
+   digitado na primeira vez é salvo no localStorage (chave "quiz_user") e,
+   nas próximas vezes, aparece como "Conta vinculada: @..." e conecta
+   direto, sem digitar. Isso NÃO é login oficial do TikTok (OAuth / Login
+   Kit): o @ automático de verdade, sem digitar nem na primeira vez, só é
+   possível com login oficial, que exige conta de desenvolvedor TikTok,
+   Client Key/Secret e aprovação do TikTok — não dá para ligar só com o
+   código atual, sem essas credenciais. Quando houver essas credenciais,
+   troque este fluxo por um botão "Entrar com TikTok" que preencha `name`
+   com o @ da conta logada. */
+let ws=null,name="",want=false,retry=null,state="idle",cat="all",toastT=null;
+/* Jogo escolhido pelo clique no card/banner. O botão Jogar do painel
+   Conectar abre ESTE jogo — nunca o banner rotativo nem um padrão.
+   Fica salvo para sobreviver a recarregar a página no meio da conexão. */
+const GAME_PATHS={"/mundo3d":"Boquenilce — Mundo 3D","/cris-greg":"Cris e Greg — Mundo 3D","/jogo":"Quiz dos Pontos","/desenho":"Adivinha o Desenho","/bingo":"Bingo da Live","/arena":"Arena da Treta","/pipas":"Duelo de Pipas","/caca":"Caça-Palavras do Chat","/forca":"Forca do Chat","/stop":"Stop do Chat","/corrida":"Corrida do Chat","/desenha-foto":"Desenha sua foto 🌹"};
+let selectedGame=null;
+function selectGame(path,isMundo){
+  if(!GAME_PATHS[path])return;
+  selectedGame={path:path,isMundo:!!isMundo,title:GAME_PATHS[path]};
+  try{localStorage.setItem("selected_game",JSON.stringify(selectedGame));}catch(_){}
+  const b=$("playBtn");if(b)b.textContent="▶ Jogar: "+selectedGame.title;
+  const cg=$("chosenGame");if(cg){cg.hidden=false;cg.textContent="🎮 Jogo escolhido: "+selectedGame.title+". Ajuste a ⚙️ Configurações aqui embaixo (voz e narrador) ou toque em ▶ Jogar para entrar.";}
+}
+try{const sg=JSON.parse(localStorage.getItem("selected_game")||"null");if(sg&&GAME_PATHS[sg.path])selectGame(sg.path,sg.path==="/mundo3d"||sg.path==="/cris-greg");}catch(_){}
+function savedUser(){try{return localStorage.getItem("quiz_user")||"";}catch(_){return "";}}
+function showConnMode(){
+  const sv=savedUser();
+  const linked=!!sv&&/^[a-z0-9_.]{2,24}$/.test(sv);
+  $("connForm").hidden=linked;$("connLinked").hidden=!linked;
+  if(linked){$("linkedName").textContent="@"+sv;name=sv;$("u").value="@"+sv;}
+  else{name="";}
+  return linked;
+}
+try{const sv=savedUser();if(sv)$("u").value="@"+sv;}catch(_){}
+
+/* ---------- abas ---------- */
+function show(tab){
+  $("tab-games").hidden=tab!=="games";$("tab-conn").hidden=tab!=="conn";$("tab-plans").hidden=tab!=="plans";if(tab==="conn")cfgPaint();
+  $("nav-games").classList.toggle("on",tab==="games");$("nav-plans").classList.toggle("on",tab==="plans");
+  window.scrollTo(0,0);
+}
+$("nav-games").onclick=()=>{show("games");$("nav-perfil").classList.remove("on");};
+$("nav-plans").onclick=()=>{show("plans");refreshAccess();$("nav-perfil").classList.remove("on");catalogoPlanos(true);window.scrollTo(0,0);};
+$("nav-perfil").onclick=()=>{show("plans");refreshAccess();$("nav-plans").classList.remove("on");$("nav-perfil").classList.add("on");catalogoPlanos(false);if(accToken()){$("loggedBox").hidden=false;$("authBox").hidden=true;}else{$("authBox").hidden=false;$("loggedBox").hidden=true;}window.scrollTo(0,0);};
+$("linkbtn").onclick=()=>show("conn");
+
+/* ---------- ⚙️ Configurações: voz e narrador (vale p/ todos os jogos) ----------
+   cfg_voz: "0" desliga toda voz (padrão ligada). cfg_narrador: "0" desliga o
+   narrador dos jogos 2D (padrão LIGADO: ele já fala sem precisar mexer).
+   Os jogos leem as
+   duas chaves ao abrir; não há mais botão de voz na tela do jogo. */
+function cfgGet(k,def){try{const v=localStorage.getItem(k);return v===null?def:v;}catch(_){return def;}}
+function cfgSet(k,v){try{localStorage.setItem(k,v);}catch(_){}}
+function cfgPaint(){
+  const voz=cfgGet("cfg_voz","1")!=="0",nar=cfgGet("cfg_narrador","1")!=="0";
+  $("cfgVoz").textContent=voz?"🔊 Ligada":"🔇 Desligada";
+  $("cfgNarrador").textContent=nar?"🎙️ Ligado":"🔇 Desligado";
+}
+$("cfgVoz").onclick=()=>{
+  const ligar=cfgGet("cfg_voz","1")==="0";
+  cfgSet("cfg_voz",ligar?"1":"0");
+  if(!ligar)cfgSet("cfg_narrador","0"); /* sem voz, narrador também desliga (nada de "ligado mas mudo") */
+  cfgPaint();
+  $("cfgMsg").textContent=ligar?"Voz ligada.":"Voz e narrador desligados.";
+};
+$("cfgNarrador").onclick=()=>{
+  const ligar=cfgGet("cfg_narrador","1")==="0";
+  cfgSet("cfg_narrador",ligar?"1":"0");
+  if(ligar){cfgSet("cfg_voz","1");} /* narrador ligado exige a voz ligada */
+  cfgPaint();
+  if(ligar){$("cfgMsg").textContent="Narrador ligado! Ele já vai falar nos jogos.";speakNarrador("Narrador ligado! Vou falar nos jogos, saudar quem entrar e chamar a galera para brincar!");}
+  else $("cfgMsg").textContent="Narrador desligado.";
+};
+/* Testar a voz: narrador normal e humanizado em pt-BR, SEM sotaque
+   cearense — esse é só da Boquenilce, no Mundo 3D. */
+async function speakNarrador(texto){
+  /* Toca no clique da pessoa = áudio liberado pelo aparelho. */
+  try{
+    const r=await fetch("/api/voz",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({texto:texto,speaker:"narrador"})});
+    if(!r.ok)throw new Error("voz "+r.status);
+    const url=URL.createObjectURL(await r.blob());
+    const a=new Audio(url);
+    a.onended=a.onerror=()=>URL.revokeObjectURL(url);
+    await a.play();return true;
+  }catch(_){
+    if(!("speechSynthesis" in window))return false;
+    try{
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance(texto);
+      u.lang="pt-BR";u.rate=1;u.pitch=1;
+      const vs=speechSynthesis.getVoices().filter(v=>/^pt[-_]BR/i.test(v.lang));
+      if(vs.length)u.voice=vs[0];
+      speechSynthesis.speak(u);return true;
+    }catch(__){return false;}
+  }
+}
+$("cfgTestVoice").onclick=async()=>{
+  if(cfgGet("cfg_voz","1")==="0"){$("cfgMsg").textContent="A voz está desligada. Ligue a Voz aqui em cima para testar.";return;}
+  $("cfgMsg").textContent="Testando a voz…";
+  const texto="Olá! A voz do jogo está funcionando. Bom jogo para você!";
+  if(await speakNarrador(texto))return;
+  $("cfgMsg").textContent="Não consegui tocar a voz de teste neste aparelho.";
+};
+
+/* Testar jogo: abre a demonstração (demo) do jogo escolhido no menu,
+   com áudio destravado no clique. Sem jogo escolhido, pede p/ escolher. */
+$("cfgTestGame").onclick=()=>{
+  if(!selectedGame){show("games");toast("Escolha um jogo primeiro para testar.");return;}
+  primeAudio();want=false;
+  location.href=selectedGame.path+"?demo=1&audio=1&v=20261214c"+(selectedGame.isMundo?"":voiceQS());
+};
+/* Começar live agora: vai para onde coloca o @ do TikTok; se a conta já
+   está vinculada, conecta direto nela (mesmo fluxo do botão Conectar). */
+$("cfgStartLive").onclick=()=>{
+  showConnMode();show("conn");
+  if(!$("connLinked").hidden)$("conn").click();
+  else $("u").focus();
+};
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove("on"),3500);}
+
+/* ---------- filtro e pesquisa ---------- */
+function filter(){
+  const q=$("q").value.trim().toLowerCase();let n=0;
+  document.querySelectorAll("#grid > .card").forEach(c=>{
+    const ok=(cat==="all"||c.dataset.c===cat)&&(!q||c.dataset.n.includes(q));
+    c.hidden=!ok;if(ok)n++;
+  });
+  $("count").textContent=n+(n===1?" jogo":" jogos");
+  $("none").hidden=n>0;
+}
+document.querySelectorAll("#chips .chip").forEach(b=>b.onclick=()=>{
+  cat=b.dataset.c;
+  document.querySelectorAll("#chips .chip").forEach(x=>x.classList.toggle("on",x===b));
+  filter();
+});
+$("q").oninput=filter;
+
+/* ---------- sessão do TikTok ---------- */
+let retryCountdown=null;
+function stopRetryCountdown(){clearInterval(retryCountdown);retryCountdown=null;}
+function startRetryCountdown(sec, baseMsg){
+  stopRetryCountdown();
+  let left=sec;
+  const show=()=>{ if(state!=="error"&&state!=="waiting")return; $("st").textContent=baseMsg+" Tentando de novo em "+left+"s."; };
+  show();
+  retryCountdown=setInterval(()=>{
+    left--;
+    if(left<=0){ stopRetryCountdown(); if(state==="error"||state==="waiting")$("st").textContent=baseMsg+" Tentando de novo agora..."; }
+    else show();
+  },1000);
+}
+function setState(s, message, retryIn){
+  state=s;
+  const dot=$("dot"),tx=$("sess"),st=$("st");
+  dot.className="dot"+(s==="connected"?" g":s==="idle"?"":" w");
+  st.className="st";
+  if(s==="idle"){stopRetryCountdown();tx.textContent="Nenhuma sessão ativa";st.textContent="";}
+  else if(s==="connecting"){stopRetryCountdown();tx.textContent="Conectando @"+name+"...";st.textContent="Conectando...";}
+  else if(s==="waiting"){tx.textContent="@"+name+" · aguardando a live ⏳";const msg=message||"⏳ Aguardando você entrar ao vivo no TikTok...";st.textContent=msg;if(retryIn&&retryIn>0)startRetryCountdown(retryIn,msg);else stopRetryCountdown();}
+  else if(s==="error"){
+    // Mostra a mensagem exata que o servidor mandou, no topo e no #st,
+    // em vez de só "aguardando a live" — é o diagnóstico do que falhou.
+    const msg=message||"Erro ao conectar com o TikTok.";
+    tx.textContent=msg;
+    st.textContent=msg;
+    st.className="st err";
+    if(retryIn&&retryIn>0) startRetryCountdown(retryIn, msg);
+  }
+  else if(s==="connected"){stopRetryCountdown();tx.textContent="@"+name+" · ao vivo ✅";st.textContent="✅ Live conectada! Vá em Jogos e toque em Jogar agora.";}
+}
+function cleanName(){
+  // NÃO corta o .com: ele pode fazer parte do @ (ex: usuario.com).
+  // Só tira espaços, o @ inicial e deixa em minúsculo.
+  const n=$("u").value.trim().toLowerCase().replace(/\s+/g,"").replace(/^@/,"");
+  $("u").value=n?"@"+n:"";return n;
+}
+function openWs(){
+  clearTimeout(retry);
+  if(ws){ws.onclose=null;ws.close();}
+  const proto=location.protocol==="https:"?"wss":"ws";
+  ws=new WebSocket(proto+"://"+location.host+"/?room="+encodeURIComponent(name));
+  ws.onmessage=ev=>{
+    try{
+      const m=JSON.parse(ev.data);if(m.type!=="status")return;
+      const was=state;
+      if(m.state==="connected") setState("connected");
+      else if(m.state==="error") setState("error", m.message, m.retryIn);
+      else if(m.state==="waiting") setState("waiting", m.message, m.retryIn);
+      else setState("connecting");
+      if(m.state==="connected"&&was!=="connected")toast("Live conectada! Escolha um jogo.");
+    }catch(_){}
+  };
+  ws.onclose=ev=>{
+    if(ev.code===1008){want=false;setState("idle");$("st").textContent="Esse @ não parece válido. Confira e tente de novo.";$("st").className="st err";return;}
+    if(want){setState("connecting");$("st").textContent="Conexão com o servidor caiu. Tentando de novo em 3s...";}
+  };
+}
+$("conn").onclick=()=>{
+  // Se há conta vinculada, conecta direto nela, sem digitar.
+  // Senão, usa o @ digitado e salva como conta vinculada.
+  if(!$("connLinked").hidden){
+    const sv=savedUser();
+    if(/^[a-z0-9_.]{2,24}$/.test(sv)){name=sv;want=true;setState("connecting");openWs();return;}
+  }
+  name=cleanName();
+  if(!/^[a-z0-9_.]{2,24}$/.test(name)){$("st").textContent="Digite um @ válido, sem espaços.";$("st").className="st err";return;}
+  try{localStorage.setItem("quiz_user",name);}catch(_){}
+  showConnMode();
+  want=true;setState("connecting");openWs();
+};
+$("swap").onclick=()=>{
+  try{localStorage.removeItem("quiz_user");}catch(_){}
+  want=false;clearTimeout(retry);
+  if(ws){ws.onclose=null;try{ws.close();}catch(_){}}
+  name="";$("u").value="";setState("idle");showConnMode();$("u").focus();
+};
+/* ---------- Testar conexão (diagnóstico) ----------
+   Testa a ligação com a live de verdade e mostra a versão da biblioteca
+   do TikTok + o erro real, sem abrir jogo nenhum. É esse texto que o
+   Cleiton manda se a conexão ainda falhar na live. */
+$("diagBtn").onclick=async()=>{
+  const out=$("diagOut");
+  const u=(!$("connLinked").hidden&&savedUser())||cleanName();
+  if(!/^[a-z0-9_.]{2,24}$/.test(u)){out.hidden=false;out.textContent="Digite um @ válido, sem espaços, para testar a conexão.";return;}
+  out.hidden=false;out.textContent="Testando conexão com @"+u+"…";
+  try{
+    const r=await fetch("/test?room="+encodeURIComponent(u));
+    const d=await r.json();
+    const live=d.isLive===true?"no ar ✅":d.isLive===false?"offline (não está ao vivo agora)":"não deu para checar";
+    out.innerHTML=
+      "Biblioteca TikTok: <b>"+(d.connectorVersion||"?")+"</b> (package.json: "+(d.declaredVersion||"?")+")\n"+
+      "Chave Euler: <b>"+(d.signApiKeySet?"configurada":"NÃO configurada")+"</b>\n"+
+      "Live: <b>"+live+"</b>\n"+
+      "Motivo: <b>"+(d.message||d.error||"sem erro")+"</b>"+
+      (d.error&&d.error!==d.message?"\nErro real: "+d.error:"");
+  }catch(_){
+    out.textContent="Não consegui falar com o servidor. Confira se o site está no ar e tente de novo.";
+  }
+};
+$("playBtn").onclick=()=>{
+  /* Abre o jogo que a pessoa clicou, guardado em selectedGame.
+     playGame cuida dos avisos se ainda não conectou / não está ao vivo,
+     sem perder o jogo escolhido. */
+  if(selectedGame){playGame(selectedGame.path,selectedGame.isMundo,true);return;}
+  show("games");
+  toast("Escolha um jogo primeiro.");
+};
+$("openTikTok").onclick=()=>{
+  const typed=($("u")&&$("u").value||"").trim().toLowerCase().replace(/\s+/g,"").replace(/^@/,"");
+  const u=(name||savedUser()||typed||"").replace(/^@/,"");
+  const url=u?"https://www.tiktok.com/@"+encodeURIComponent(u):"https://www.tiktok.com";
+  window.open(url,"_blank","noopener");
+};
+
+/* ---------- abrir os jogos ---------- */
+/* Trava de acesso SO NO MENU: antes de abrir o jogo, o menu confere no
+   servidor se a conta tem teste gratis ou plano pago. Sem login ou com o
+   tempo acabado, abre a aba Planos em vez do jogo. Dentro do jogo nao
+   aparece nada de pagamento: o servidor tambem trava o chat do jogo
+   quando o tempo acaba (a tela fica igual, so para de receber votos). */
+function accToken(){try{return localStorage.getItem("quiz_account_token")||"";}catch(_){return "";}}
+function accSetToken(t){try{if(t)localStorage.setItem("quiz_account_token",t);else localStorage.removeItem("quiz_account_token");}catch(_){}}
+async function accessCheck(){
+  const t=accToken();if(!t)return{ok:false,reason:"login"};
+  try{
+    const r=await fetch("/api/access/status?token="+encodeURIComponent(t));
+    const d=await r.json();
+    if(!d.ok||!d.loggedIn)return{ok:false,reason:"login"};
+    if(d.status==="expired")return{ok:false,reason:"expired"};
+    return{ok:true,status:d};
+  }catch(_){return{ok:true};} // se o servidor nao responder, nao trava o jogo
+}
+
+/* ---------- destravar áudio no clique do Jogar ----------
+   Navegador só libera som depois de gesto da pessoa. O clique no
+   card/Jogar/teste é esse gesto: aqui a gente cria/resume o
+   AudioContext, toca um silêncio curtinho e acorda a voz do
+   aparelho ANTES de navegar. Como o jogo é do mesmo site, o Chrome
+   costuma manter a liberação na página do jogo (media engagement /
+   ativação transitória) e música+narrador já começam sozinhos.
+   Limite honesto: abrir o link do jogo direto, sem passar pelo menu
+   e sem nenhum toque, o navegador pode segurar o som até o 1º toque
+   — nenhum site consegue furar isso. */
+let _primeCtx=null;
+function primeAudio(){
+  try{sessionStorage.setItem("audio_unlocked",String(Date.now()));}catch(_){}
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(AC){_primeCtx=_primeCtx||new AC();
+      if(_primeCtx.state==="suspended")_primeCtx.resume();
+      const o=_primeCtx.createOscillator(),g=_primeCtx.createGain();
+      g.gain.value=0.0001;o.connect(g);g.connect(_primeCtx.destination);
+      o.start();o.stop(_primeCtx.currentTime+0.05);}
+  }catch(_){}
+  try{const a=new Audio("data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=");
+    a.volume=0.01;const p=a.play();if(p&&p.catch)p.catch(()=>{});}catch(_){}
+  try{if("speechSynthesis" in window){speechSynthesis.resume();
+    const u=new SpeechSynthesisUtterance(" ");u.volume=0;u.rate=2;speechSynthesis.speak(u);}}catch(_){}
+}
+["pointerdown","touchstart","keydown","click"].forEach(ev=>
+  document.addEventListener(ev,primeAudio,{capture:true,passive:true}));
+function voiceQS(){
+  /* Narrador ligado por padrão; só desliga se a pessoa desligar nas
+     Configurações. Vai explícito na URL p/ o jogo não depender só do
+     localStorage (ex.: app instalado x navegador). */
+  const on=cfgGet("cfg_voz","1")!=="0"&&cfgGet("cfg_narrador","1")!=="0";
+  return "&voice="+(on?"1":"0");
+}
+async function playGame(path,isMundo,enterNow){
+  selectGame(path,isMundo); /* lembra o jogo clicado p/ o Jogar do painel */
+  if(!enterNow){
+    /* Clicar num jogo SEMPRE abre esta abinha antes de entrar — mesmo com
+       a live já conectada — para dar a opção de abrir as Configurações
+       (voz/narrador/teste) e só depois tocar em ▶ Jogar. */
+    showConnMode();show("conn");cfgPaint();
+    return;
+  }
+  if(state!=="connected"){
+    toast(name?"Entre ao vivo no TikTok e espere ficar ao vivo ✅ no topo.":"Conecte seu @ primeiro.");
+    show("conn");return;
+  }
+  const a=await accessCheck();
+  if(!a.ok){
+    show("plans");refreshAccess();
+    toast(a.reason==="login"?"Faça login na aba Planos para usar os jogos.":"Seu tempo grátis acabou. Escolha um plano na aba Planos.");
+    return;
+  }
+  if(isMundo&&a.status&&a.status.mundoAllowed===false){
+    show("plans");refreshAccess();
+    toast("O Mundo 3D é do Plano Premium 💎. Seu Plano Plus libera os jogos 2D; o Mundo 3D só nos 30 minutos grátis do dia.");
+    return;
+  }
+  want=false;primeAudio();
+  location.href=path+"?v=20261214c&audio=1&room="+encodeURIComponent(name)+"&auto=1&clean=1"+(isMundo?"":voiceQS());
+}
+const playMundo3d=()=>playGame("/mundo3d",true);
+const playCrisGreg=()=>playGame("/cris-greg",true);
+const playQuiz=()=>playGame("/jogo");
+const playDraw=()=>playGame("/desenho");
+const playBingo=()=>playGame("/bingo");
+const playArena=()=>playGame("/arena");
+const playPipas=()=>playGame("/pipas");
+const playCaca=()=>playGame("/caca");
+const playForca=()=>playGame("/forca");
+const playStop=()=>playGame("/stop");
+const playCorrida=()=>playGame("/corrida");
+const playFoto=()=>playGame("/desenha-foto");
+function testMundo3d(){want=false;primeAudio();location.href="/mundo3d?audio=1";}
+function testCrisGreg(){want=false;primeAudio();location.href="/cris-greg?demo=1&audio=1";}
+function testQuiz(){want=false;primeAudio();location.href="/jogo?demo=1&audio=1"+voiceQS();}
+function testDraw(){want=false;primeAudio();location.href="/desenho?demo=1&audio=1"+voiceQS();}
+function testBingo(){want=false;primeAudio();location.href="/bingo?demo=1&audio=1"+voiceQS();}
+function testArena(){want=false;primeAudio();location.href="/arena?demo=1&audio=1"+voiceQS();}
+function testPipas(){want=false;primeAudio();location.href="/pipas?demo=1&audio=1"+voiceQS();}
+function testCaca(){want=false;primeAudio();location.href="/caca?demo=1&audio=1"+voiceQS();}
+function testForca(){want=false;primeAudio();location.href="/forca?demo=1&audio=1"+voiceQS();}
+function testStop(){want=false;primeAudio();location.href="/stop?demo=1&audio=1"+voiceQS();}
+function testCorrida(){want=false;primeAudio();location.href="/corrida?demo=1&audio=1"+voiceQS();}
+function testFoto(){want=false;primeAudio();location.href="/desenha-foto?demo=1&audio=1"+voiceQS();}
+/* ---------- herói rotativo: troca a cada 4s entre os 9 jogos jogáveis ---------- */
+const HERO=[
+ {emoji:"🍊",img:"/boquenilce-rosto.png",badge:"NOVO",title:"Boquenilce — Mundo 3D",desc:"Ela anda no beco, responde o chat falando e reage a cada presente da live.",bg:"linear-gradient(135deg,#ff2e88,#a855f7 55%,#0c1450)",play:playMundo3d,test:testMundo3d},
+ {emoji:"🏙️",badge:"NOVO",title:"Cris e Greg — Mundo 3D",desc:"Os dois caminham pela cidade, respondem o chat falando e reagem a cada presente da live.",bg:"linear-gradient(135deg,#0ea5e9,#2563eb 55%,#0c1450)",play:playCrisGreg,test:testCrisGreg},
+ {emoji:"❓",badge:"NOVO JOGO",title:"Quiz dos Pontos",desc:"Perguntas brasileiras. Seu chat vota com A, B, C ou D e o apresentador narra tudo.",bg:"radial-gradient(circle at 85% 20%,rgba(255,200,61,.55),transparent 45%),linear-gradient(135deg,#1b2a9a,#0c1450 70%)",play:playQuiz,test:testQuiz},
+ {emoji:"✏️",badge:"NOVO",title:"Adivinha o Desenho",desc:"O lápis desenha na tela e o chat digita o palpite. Quem acertar primeiro ganha mais pontos.",bg:"linear-gradient(135deg,#f472b6,#7c3aed 50%,#0891b2)",play:playDraw,test:testDraw},
+ {emoji:"🎲",badge:"NOVO",title:"Bingo da Live",desc:"Bolas coloridas de 1 a 75 a cada 20 segundos. Complete a cartela e grite BINGO no chat!",bg:"linear-gradient(135deg,#fb923c,#ec4899 50%,#7c3aed)",play:playBingo,test:testBingo},
+ {emoji:"⚔️",badge:"NOVO",title:"Arena da Treta",desc:"Quem comenta entra na treta! Sua foto vira lutador, esbarra nos outros e tira os pontos deles.",bg:"linear-gradient(135deg,#ff2d95,#7c3aed 50%,#0891b2)",play:playArena,test:testArena},
+ {emoji:"🪁",badge:"NOVO",title:"Duelo de Pipas",desc:"Comente e sua pipa sobe no céu do pôr do sol. Corte a pipa dos outros e ganhe pontos.",bg:"linear-gradient(135deg,#f59e0b,#f97316 50%,#7c3aed)",play:playPipas,test:testPipas},
+ {emoji:"🔍",badge:"NOVO",title:"Caça-Palavras do Chat",desc:"10 verbos de ação escondidos na grade. Comente a palavra que achou e ganhe pontos.",bg:"linear-gradient(135deg,#a855f7,#ec4899 50%,#0891b2)",play:playCaca,test:testCaca},
+ {emoji:"🪢",badge:"NOVO",title:"Forca do Chat",desc:"Vote numa letra no chat. Letra certa revela, errada tira uma vida do boneco.",bg:"linear-gradient(135deg,#78350f,#451a03 60%,#166534)",play:playForca,test:testForca},
+ {emoji:"🛑",badge:"NOVO",title:"Stop do Chat",desc:"Letra sorteada, 5 categorias. Comente uma resposta com a letra — repetida não vale.",bg:"linear-gradient(135deg,#dc2626,#7c3aed 60%,#1e3a8a)",play:playStop,test:testStop},
+ {emoji:"🏎️",badge:"NOVO",title:"Corrida do Chat",desc:"Comente !carro ou !moto e acelere. Cada comentário empurra seu veículo até a chegada.",bg:"linear-gradient(135deg,#1f2937,#0f766e 50%,#b45309)",play:playCorrida,test:testCorrida},
+ {emoji:"🎨",badge:"NOVO",title:"Desenha sua foto 🌹",desc:"Comente EU e entre na fila: o pintor desenha sua foto de perfil no cavalete, do esboço à pintura, ao vivo!",bg:"linear-gradient(135deg,#0ea5e9,#f472b6 60%,#be123c)",play:playFoto,test:testFoto},
+];
+let heroIdx=0,heroTimer=null;
+function showHero(i){
+  heroIdx=i;const h=HERO[i];
+  $("heroBig").innerHTML=h.img?'<img src="'+h.img+'" alt="Boquenilce">':h.emoji;$("heroBadge").textContent=h.badge;
+  $("heroTitle").textContent=h.title;$("heroDesc").textContent=h.desc;
+  $("hero").style.background=h.bg;$("hero").classList.toggle("claro",!!h.img);
+  document.querySelectorAll("#heroDots i").forEach((d,k)=>d.classList.toggle("on",k===i));
+}
+function heroStart(){
+  $("heroDots").innerHTML=HERO.map((_,k)=>'<i data-k="'+k+'"></i>').join("");
+  document.querySelectorAll("#heroDots i").forEach(d=>d.onclick=()=>{showHero(+d.dataset.k);heroRestart();});
+  showHero(0);
+  heroTimer=setInterval(()=>showHero((heroIdx+1)%HERO.length),4000);
+}
+function heroRestart(){clearInterval(heroTimer);heroTimer=setInterval(()=>showHero((heroIdx+1)%HERO.length),4000);}
+$("cardMundo3d").onclick=playMundo3d;
+$("cardMundo3dTest").onclick=testMundo3d;
+$("cardCrisGreg").onclick=playCrisGreg;
+$("cardCrisGregTest").onclick=testCrisGreg;
+$("cardDraw").onclick=playDraw;
+$("cardDrawTest").onclick=testDraw;
+$("cardBingo").onclick=playBingo;
+$("cardBingoTest").onclick=testBingo;
+$("cardArena").onclick=playArena;
+$("cardArenaTest").onclick=testArena;
+$("cardPipas").onclick=playPipas;
+$("cardPipasTest").onclick=testPipas;
+$("cardCaca").onclick=playCaca;
+$("cardCacaTest").onclick=testCaca;
+$("cardForca").onclick=playForca;
+$("cardForcaTest").onclick=testForca;
+$("cardStop").onclick=playStop;
+$("cardStopTest").onclick=testStop;
+$("cardCorrida").onclick=playCorrida;
+$("cardCorridaTest").onclick=testCorrida;
+$("cardFoto").onclick=playFoto;
+$("cardFotoTest").onclick=testFoto;
+$("heroPlay").onclick=()=>HERO[heroIdx].play();
+$("cardQuiz").onclick=playQuiz;
+$("heroTest").onclick=()=>HERO[heroIdx].test();
+$("cardTest").onclick=testQuiz;
+/* ---------- conta, acesso e Pix direto (so no menu / aba Planos) ---------- */
+function fmtLeft(sec){sec=Math.max(0,Math.round(sec));const m=Math.floor(sec/60),s=sec%60;return String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");}
+function fmtDate(ts){if(!ts)return"—";return new Date(ts).toLocaleString("pt-BR");}
+async function apiJson(url,body){
+  const r=await fetch(url,{method:body?"POST":"GET",headers:{"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});
+  return r.json();
+}
+async function accMe(){
+  const t=accToken();if(!t){showLoggedOut();return null;}
+  try{
+    const d=await apiJson("/api/auth/me?token="+encodeURIComponent(t));
+    if(!d.ok||!d.loggedIn){accSetToken("");showLoggedOut();return null;}
+    if(d.token)accSetToken(d.token); // servidor mandou token novo (conta mudou, ex.: plano aprovado): guarda o atualizado
+    showLoggedIn(d);linkAccessRoom();return d;
+  }catch(_){return null;}
+}
+function showLoggedOut(){
+  $("authBox").hidden=false;$("loggedBox").hidden=true;
+  $("accStatus").textContent="Faça login para ver seu tempo grátis e seus planos.";
+}
+function showLoggedIn(d){
+  $("authBox").hidden=true;$("loggedBox").hidden=false;
+  $("accHello").textContent=d.user.name;
+  $("accInfo").textContent="Nome: "+d.user.name+(d.user.tiktokRoom?"\nTikTok: @"+d.user.tiktokRoom:"\nTikTok: ainda não vinculado")+"\nConta criada em: "+fmtDate(d.user.createdAt);
+  refreshAccessText(d);fillPerfil(d);
+}
+
+function fillPerfil(d){
+  if(!d||!d.user)return;
+  $("pfRoom").textContent=d.user.tiktokRoom?("♪ @"+d.user.tiktokRoom):"";
+  const paid=d.status==="paid";
+  $("pfVip").hidden=!paid;$("pfVipCard").hidden=!paid;
+  const usedMin=Math.floor((d.freeUsedSec||0)/60);
+  const remMin=Math.max(0,30-usedMin);
+  $("pfFreeTxt").textContent=remMin+" / 30 min";
+  $("pfFreeUsed").textContent=usedMin+" min utilizados";
+  $("pfFreeBar").style.width=(remMin/30*100)+"%";
+  const planoNome=d.plan==="premium30"?"Premium 💎 30 dias (jogos 2D + Mundo 3D)":d.plan==="1h"?"Plus 1 hora e meia (só jogos 2D)":d.plan==="7d"?"Plus 7 dias (só jogos 2D)":"Plus 30 dias (só jogos 2D)";
+  $("pfPlanoTxt").innerHTML=paid
+    ? (d.plan==="criador"?"👑 Você é o criador: acesso total para sempre, sem limite.<br>Os planos abaixo são para os outros usuários.":"👑 Plano "+planoNome+" ativo, válido até "+fmtDate(d.paidUntil)+".<br>"+(d.plan==="premium30"?"Você usa os jogos 2D e o Mundo 3D sem limite até essa data.":"Você usa os jogos 2D sem limite até essa data. O Mundo 3D é do Plano Premium 💎 (vale nos 30 min grátis do dia)."))
+    : "Você ainda não tem plano. Seus 30 minutos grátis de hoje estão na carteira aí em cima.<br><button class=\"btn-gold\" type=\"button\" onclick=\"document.querySelector('.plans').scrollIntoView({behavior:'smooth'})\">Comprar um plano</button>";
+  $("pfHistBox").textContent="Hoje: "+usedMin+" de 30 minutos grátis utilizados. Renova à meia-noite.";
+  if(paid){
+    const ms=d.paidUntil-Date.now();
+    const days=Math.max(0,Math.ceil(ms/86400000));
+    const total=(d.plan==="30d"||d.plan==="premium30")?30:(d.plan==="7d"?7:1);
+    $("pfVipDays").textContent=d.plan==="criador"?"Acesso para sempre 👑":days+(days===1?" dia restante":" dias restantes");
+    $("pfVipBar").style.width=Math.min(100,days/total*100)+"%";
+    $("pfVipUsed").textContent=Math.max(0,total-days)+" dias utilizados";
+    $("pfVipPlan").textContent=d.plan==="criador"?"Criador":d.plan==="premium30"?"Plano Premium 💎":"Plano Plus";
+    $("pfVipEnd").textContent=d.plan==="criador"?"Sem vencimento":"Vencimento: "+fmtDate(d.paidUntil);
+  }
+}
+$("pfDados").onclick=()=>{$("accInfo").hidden=!$("accInfo").hidden;};
+$("pfHist").onclick=()=>{$("pfHistBox").hidden=!$("pfHistBox").hidden;};
+$("pfPlano").onclick=()=>{$("pfPlanoBox").hidden=!$("pfPlanoBox").hidden;};
+try{$("pfPlanoBox").appendChild($("plansWrap"));}catch(_){}
+function catalogoPlanos(soCatalogo){
+  const pw=$("plansWrap");
+  if(soCatalogo){$("tab-plans").appendChild(pw);$("loggedBox").hidden=true;$("authBox").hidden=true;}
+  else if(!$("loggedBox").hidden||accToken()){$("pfPlanoBox").appendChild(pw);}
+}
+function refreshAccessText(d){
+  if(!d){$("accStatus").textContent="Faça login para ver seu tempo grátis e seus planos.";return;}
+  if(d.status==="paid")$("accStatus").textContent="✅ Plano "+(d.plan==="criador"?"Criador":d.plan==="premium30"?"Premium 💎 (2D + Mundo 3D)":"Plus (só jogos 2D)")+" ativo até "+fmtDate(d.paidUntil)+".";
+  else if(d.status==="trial")$("accStatus").textContent="⏳ Grátis hoje: restam "+fmtLeft(d.freeRemainingSec)+" de 30 minutos.\nTodo dia renova. Para usar sem limite, escolha um plano abaixo.";
+  else $("accStatus").textContent="⛔ Seus 30 minutos grátis de hoje acabaram.\nAmanhã renova sozinho — ou escolha um plano abaixo para continuar agora.";
+}
+async function refreshAccess(){
+  const t=accToken();if(!t){refreshAccessText(null);return;}
+  try{const d=await apiJson("/api/access/status?token="+encodeURIComponent(t));if(d.ok&&d.loggedIn){if(d.token)accSetToken(d.token);refreshAccessText(d);fillPerfil(d);}}catch(_){}
+}
+async function linkAccessRoom(){
+  const t=accToken(),sv=savedUser();if(!t||!sv)return;
+  try{await apiJson("/api/access/link",{token:t,room:sv});}catch(_){}
+}
+$("accLogin").onclick=async()=>{
+  const contact=$("accContact").value.trim(),pw=$("accPass").value;
+  $("accMsg").textContent="Entrando...";
+  try{
+    const d=await apiJson("/api/auth/login",{contact,password:pw,token:accToken()});
+    if(!d.ok){$("accMsg").textContent=d.error||"Não consegui entrar.";$("accMsg").className="st err";return;}
+    accSetToken(d.token);$("accMsg").textContent="";showLoggedIn(d);linkAccessRoom();toast("Bem-vindo de volta, "+d.user.name+"!");
+  }catch(_){$("accMsg").textContent="Não consegui falar com o servidor.";}
+};
+$("accRegister").onclick=async()=>{
+  const name=$("accName").value.trim(),contact=$("accContact").value.trim(),pw=$("accPass").value;
+  $("accMsg").textContent="Criando sua conta...";
+  try{
+    const d=await apiJson("/api/auth/register",{name,contact,password:pw});
+    if(!d.ok){$("accMsg").textContent=d.error||"Não consegui criar a conta.";$("accMsg").className="st err";return;}
+    accSetToken(d.token);$("accMsg").textContent="";showLoggedIn(d);linkAccessRoom();toast("Conta criada! Você tem 30 minutos grátis todo dia.");
+  }catch(_){$("accMsg").textContent="Não consegui falar com o servidor.";}
+};
+$("accGoogle").onclick=async()=>{
+  $("accMsg").textContent="Abrindo o login do Google...";$("accMsg").className="st";
+  try{
+    const d=await apiJson("/api/auth/google/status");
+    if(!d||!d.configured){
+      $("accMsg").textContent="O login com Google ainda não está configurado: falta criar o projeto no Google Cloud e colocar GOOGLE_CLIENT_ID e GOOGLE_CLIENT_SECRET no Render. Por enquanto, crie a conta com o seu e-mail do Gmail no campo acima — é o mesmo e-mail.";
+      $("accMsg").className="st";return;
+    }
+  }catch(_){}
+  location.href="/auth/google";
+};
+$("accLogout").onclick=async()=>{
+  const t=accToken();try{await apiJson("/api/auth/logout",{token:t});}catch(_){}
+  accSetToken("");showLoggedOut();toast("Você saiu da conta.");
+  want=false;if(ws){ws.onclose=null;try{ws.close();}catch(_){}}
+  setState("idle");lockApp();
+};
+/* ---------- login na tela de entrada (mesma conta da aba Planos) ---------- */
+async function gateAuth(mode){
+  const contact=$("lgContact").value.trim(),pw=$("lgPass").value;
+  const nm=mode==="register"?$("lgName").value.trim():"";
+  $("lgMsg").textContent=mode==="register"?"Criando sua conta...":"Entrando...";$("lgMsg").className="st";
+  try{
+    const d=await apiJson(mode==="register"?"/api/auth/register":"/api/auth/login",mode==="register"?{name:nm,contact,password:pw,token:accToken()}:{contact,password:pw,token:accToken()});
+    if(!d.ok){$("lgMsg").textContent=d.error||"Não consegui entrar.";$("lgMsg").className="st err";return;}
+    accSetToken(d.token);$("lgMsg").textContent="";
+    toast(mode==="register"?"Conta criada! Você tem 30 minutos grátis todo dia.":"Bem-vindo de volta, "+d.user.name+"!");
+    unlockApp();
+  }catch(_){$("lgMsg").textContent="Não consegui falar com o servidor.";$("lgMsg").className="st err";}
+}
+$("lgLogin").onclick=()=>gateAuth("login");
+$("lgRegister").onclick=()=>gateAuth("register");
+$("lgGoogle").onclick=async()=>{
+  $("lgMsg").textContent="Abrindo o login do Google...";$("lgMsg").className="st";
+  try{
+    const d=await apiJson("/api/auth/google/status");
+    if(!d||!d.configured){
+      $("lgMsg").textContent="O login com Google ainda não está configurado: falta criar o projeto no Google Cloud e colocar GOOGLE_CLIENT_ID e GOOGLE_CLIENT_SECRET no Render. Por enquanto, crie a conta com o seu e-mail do Gmail no campo acima — é o mesmo e-mail.";
+      $("lgMsg").className="st";return;
+    }
+  }catch(_){}
+  location.href="/auth/google";
+};
+/* ---------- pagamento Pix direto ---------- */
+let curPay=null,payTimer=null;
+document.querySelectorAll("[data-plan]").forEach(b=>b.onclick=async()=>{
+  const t=accToken();
+  if(!t){show("plans");$("accMsg").textContent="Faça login primeiro para pagar um plano.";$("accMsg").scrollIntoView({behavior:"smooth",block:"center"});return;}
+  $("planMsg").textContent="Gerando o Pix...";$("payBox").hidden=true;
+  $("planMsg").scrollIntoView({behavior:"smooth",block:"center"});
+  try{
+    const d=await apiJson("/api/pay/request",{token:t,plan:b.dataset.plan});
+    if(!d.ok){
+      $("planMsg").textContent=d.error||"Não consegui gerar o Pix.";
+      $("planMsg").className="st err";$("planMsg").scrollIntoView({behavior:"smooth",block:"center"});return;
+    }
+    curPay=d.payment;$("planMsg").textContent="";
+    if(d.payment.checkoutUrl){$("planMsg").textContent="Abrindo o pagamento seguro da InfinitePay... Pague o Pix lá e volte pra cá: a liberação é automática.";clearInterval(payTimer);payTimer=setInterval(checkPay,6000);window.open(d.payment.checkoutUrl,"_blank");return;}
+    $("payTitle").textContent=d.payment.label+" — R$ "+d.payment.amount.toFixed(2).replace(".",",");
+    $("payCode").value=d.payment.brcode;
+    const img=$("payQr");
+    if(d.payment.qr){img.src=d.payment.qr;img.hidden=false;}else img.hidden=true;
+    $("payBox").hidden=false;
+    $("payMsg").textContent=d.payment.auto?"Pague o Pix no app do seu banco. A liberação é automática, em segundos, sem precisar avisar ninguém.":"Pague o Pix e depois toque em “Já paguei”. O Cleiton confere o Pix na conta dele e libera seu acesso.";
+    $("payPaid").hidden=!!d.payment.auto;
+    $("payBox").scrollIntoView({behavior:"smooth",block:"start"});
+    clearInterval(payTimer);
+    payTimer=setInterval(checkPay,6000);
+  }catch(_){$("planMsg").textContent="Não consegui falar com o servidor.";}
+});
+/* Volta do checkout InfinitePay: confirma com os dados da URL, sem depender so do webhook */
+(async()=>{try{
+  const q=new URLSearchParams(location.search);
+  const oid=q.get("order_nsu");
+  if(!oid||!accToken())return;
+  const d=await apiJson("/api/pay/confirm-return",{token:accToken(),id:oid,slug:q.get("slug")||q.get("invoice_slug")||"",transaction_nsu:q.get("transaction_nsu")||""});
+  history.replaceState(null,"",location.pathname);
+  if(d.ok&&d.payment.status==="aprovado"){refreshAccess();toast("Pagamento aprovado! Acesso liberado.");}
+}catch(_){}})();
+async function checkPay(){
+  if(!curPay)return;
+  const t=accToken();
+  try{
+    const d=await apiJson("/api/pay/status?token="+encodeURIComponent(t)+"&id="+encodeURIComponent(curPay.id));
+    if(d.ok&&d.payment.status==="aprovado"){
+      clearInterval(payTimer);curPay=null;
+      $("payMsg").textContent="✅ Pagamento aprovado! Seu acesso está liberado.";
+      refreshAccess();toast("Pagamento aprovado! Acesso liberado.");
+    }
+  }catch(_){}
+}
+$("payCopy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("payCode").value);$("payMsg").textContent="Código Pix copiado! Cole no app do seu banco.";}
+  catch(_){$("payCode").select();$("payMsg").textContent="Selecione o código e copie.";}
+};
+$("payPaid").onclick=async()=>{
+  if(!curPay)return;
+  const t=accToken();
+  try{
+    const d=await apiJson("/api/pay/paid",{token:t,id:curPay.id});
+    if(d.ok)$("payMsg").textContent="Avisado! O Cleiton vai conferir o Pix e liberar seu acesso. Fique de olho aqui.";
+    else $("payMsg").textContent=d.error||"Não consegui avisar.";
+  }catch(_){$("payMsg").textContent="Não consegui falar com o servidor.";}
+};
+/* ---------- quem usou / aprovar pagamento (Cleiton) ---------- */
+if(new URLSearchParams(location.search).has("admin")||localStorage.getItem("adminKey"))$("adminBox").hidden=false;
+$("usersBtn").onclick=async()=>{
+  const key=$("adminKey").value.trim();if(key)localStorage.setItem("adminKey",key);
+  $("usersList").textContent="Carregando...";
+  try{
+    const q=key?"?key="+encodeURIComponent(key):"";
+    const r=await fetch("/api/access/users"+q);const d=await r.json();
+    if(!d.ok){$("usersList").textContent=d.error||"Não consegui carregar.";return;}
+    if(!d.users.length){$("usersList").textContent="Ninguém criou conta ainda.";return;}
+    $("usersList").innerHTML=d.users.map(u=>{
+      const st=u.status==="paid"?"✅ pago até "+fmtDate(u.paidUntil):u.status==="trial"?"⏳ grátis: restam "+fmtLeft(u.freeRemainingSec):"⛔ grátis acabou";
+      const pays=(u.payments||[]).map(p=>p.plan+" R$ "+p.amount.toFixed(2).replace(".",",")+" ("+p.status+")").join("; ")||"nenhum pagamento";
+      return "• "+u.name+" — "+u.contact+" — entrou em "+fmtDate(u.createdAt)+" — "+st+" — "+pays;
+    }).join("\n");
+    const pend=await (await fetch("/api/pay/pending"+q)).json();
+    if(pend.ok&&(pend.payments||[]).length){
+      $("usersList").innerHTML+="\n\n⏳ Aguardando confirmação:\n"+pend.payments.map(p=>"• "+p.name+" ("+p.contact+") — "+p.plan+" R$ "+p.amount.toFixed(2).replace(".",",")+" — "+p.status+" ").join("\n");
+      pend.payments.filter(p=>p.status==="aguardando confirmacao").forEach(p=>{
+        const btn=document.createElement("button");btn.className="btn-gold";btn.style.cssText="display:block;margin:6px 0;padding:10px 14px;border:0;border-radius:10px;font:inherit;font-weight:800;cursor:pointer";
+        btn.textContent="Liberar acesso de "+p.name+" ("+p.plan+")";
+        btn.onclick=async()=>{await apiJson("/api/pay/approve",{key:key||undefined,id:p.id});$("usersBtn").onclick();refreshAccess();};
+        $("usersList").appendChild(btn);
+      });
+    }
+  }catch(_){$("usersList").textContent="Não consegui falar com o servidor.";}
+};
+heroStart();
+filter();
+setInterval(()=>{if(accToken())refreshAccess();},60000);
+/* ---------- trava de login na entrada ----------
+   Ao abrir o site, a primeira tela é o login (#loginGate, com o body
+   travado). Só depois de entrar a pessoa vê o menu com os 9 jogos.
+   Quem já está logado (token salvo e reconhecido pelo servidor) entra
+   direto no menu, sem pedir login de novo. O modo demo (?demo=1) é
+   nas páginas dos jogos, que não passam por aqui — continua livre,
+   sem login. Sair da conta volta a travar a entrada. */
+function lockApp(){document.body.classList.add("locked");$("loginGate").hidden=false;}
+function unlockApp(){
+  document.body.classList.remove("locked");$("loginGate").hidden=true;
+  accMe();
+  /* Conta vinculada: se já há um @ salvo, mostra "Conta vinculada" e
+     tenta conectar automaticamente, sem precisar tocar em Conectar. */
+  if(showConnMode()){
+    name=savedUser();
+    want=true;setState("connecting");
+    setTimeout(openWs,500);
+  }
+  if(new URLSearchParams(location.search).get("google")==="ok"){show("plans");toast("Entrou com o Google!");try{history.replaceState(null,"",location.pathname);}catch(_){}}
+}
+async function initAuth(){
+  lockApp();
+  const t=accToken();
+  if(!t)return; // sem login: fica na tela de login
+  let d=null;
+  try{
+    d=await apiJson("/api/auth/me?token="+encodeURIComponent(t));
+  }catch(_){
+    // ERRO DE REDE (ex.: servidor ainda acordando no plano gratis):
+    // NAO apaga o token — ele continua salvo e vale na proxima abertura.
+    // Antes, qualquer falha aqui apagava o token e a pessoa tinha que
+    // digitar tudo de novo, mesmo com a conta valida no servidor.
+    return;
+  }
+  if(d&&d.ok&&d.loggedIn){if(d.token)accSetToken(d.token);unlockApp();return;}
+  // So apaga o token quando o servidor RESPONDEU que ele nao vale mais
+  // (conta apagada / sessao revogada). Sem resposta, nao apaga nada.
+  if(d&&d.ok&&d.loggedIn===false)accSetToken("");
+}
+initAuth();
+</script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}</script>
+</body>
+</html>
